@@ -18,7 +18,7 @@ The program uses the Penguins CSV dataset.
 - write_results(): Saves the results to a CSV file.
 
 ## Team Members
-Kera - All five functions and program development.
+Alkera - All five functions and program development.
 
 ## How to Run
 1. Make sure Python is installed.
