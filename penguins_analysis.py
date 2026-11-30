@@ -70,7 +70,7 @@ def write_results(averages, highest, filename):
 
 
 # Main Program
-data = read_data("/penguins.csv")
+data = read_data("penguins.csv")
 
 groups = group_by_species(data)
 
