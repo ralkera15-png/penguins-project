@@ -1,9 +1,4 @@
-Average Body Mass by Species:
-Adelie : 3700.66 grams
-Gentoo : 5076.02 grams
-Chinstrap : 3733.09 grams
-
-Species with the highest average body mass:
-Gentoo - 5076.02 grams
-
-Results saved to penguin_results.csv
+Species,Average Body Mass (g),Highest Average Species
+Adelie,3700.66,Gentoo
+Gentoo,5076.02,Gentoo
+Chinstrap,3733.09,Gentoo
